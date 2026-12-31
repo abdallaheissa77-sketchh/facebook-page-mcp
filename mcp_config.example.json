@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "facebook-page": {
+      "command": "/home/antigravity/facebook-page-mcp/.venv/bin/python",
+      "args": ["/home/antigravity/facebook-page-mcp/server.py"],
+      "env": {
+        "FACEBOOK_PAGE_ACCESS_TOKEN": "REPLACE_WITH_YOUR_PERMANENT_PAGE_ACCESS_TOKEN",
+        "FACEBOOK_PAGE_ID": "OPTIONAL_AUTO_DETECTED_FROM_PAGE_TOKEN",
+        "FACEBOOK_GRAPH_VERSION": "v27.0",
+        "FACEBOOK_ALLOW_WRITE": "true",
+        "FACEBOOK_ALLOW_DELETE": "false"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+[project]
+name = "facebook-page-mcp"
+version = "0.1.0"
+description = "Cloud-ready Facebook Page MCP server & CLI (Videos, Reels, Photos, Posts, Stories, Comments, Insights) via Meta Graph API v27.0"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.32.0,<3",
+    "mcp>=1.2.0,<2",
+]
+
+[project.scripts]
+facebook-page-mcp = "server:main"
+fb-page-cli = "fb_cli:main"
