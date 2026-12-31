@@ -58,3 +58,17 @@
 - `fb_cli.py ig-media` — عرض أحدث منشورات إنستجرام
 - `fb_cli.py ig-post-photo --url URL [--caption "..."]` — نشر صورة من رابط عام
 - `fb_cli.py ig-post-reel --url URL [--caption "..."] [--no-feed]` — نشر Reel من رابط عام
+
+---
+
+## فولدر الفيديوهات على Google Drive
+
+- **الاسم:** `الراسخون في العلم - الفيديوهات`
+- **Folder ID:** `1i9xlqxE298nOrs446FY0qqJFQA5bvHB8`
+- **الرابط:** https://drive.google.com/drive/folders/1i9xlqxE298nOrs446FY0qqJFQA5bvHB8
+- رفع فيديو جديد للفولدر:
+  `gdrive mutate upload /path/to/video.mp4 --parent 1i9xlqxE298nOrs446FY0qqJFQA5bvHB8`
+- عرض الفيديوهات:
+  `gdrive readonly ls 1i9xlqxE298nOrs446FY0qqJFQA5bvHB8 --max 50`
+- تحميل فيديو ونشره على فيسبوك مباشرة (بدون جعل الملف عامًا):
+  `gdrive readonly download FILE_ID --out /tmp/video.mp4 && .venv/bin/python fb_cli.py upload-reel --file /tmp/video.mp4 --description "..."`
