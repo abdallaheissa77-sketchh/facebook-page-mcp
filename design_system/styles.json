@@ -1,0 +1,145 @@
+{
+  "version": "1.0.0",
+  "brand": "الراسخون في العلم",
+  "avoid": ["whiteboard sketch", "black-and-white stick figures", "plain white empty backgrounds", "static unedited slideshows"],
+  "default_aspect_ratio": "9:16",
+  "google_flow_budget": {
+    "plan": "Google AI Pro",
+    "monthly_credits": 1000,
+    "daily_free_credits": 50,
+    "omni_flash_1_2_rates_credits_per_sec": {
+      "360p_up_to_10s": 1,
+      "360p_after_10s": 2,
+      "720p_up_to_10s": 3,
+      "720p_after_10s": 6
+    },
+    "approx_720p_10s_clips_per_month": 33,
+    "reserve_rule": "Prefer Hybrid or Nano Banana Motion Stills whenever full character/world animation is not strictly needed, saving Flow credits for hooks and hero action shots."
+  },
+  "production_tracks": {
+    "google_flow": {
+      "name_ar": "Google Flow (Omni Flash 1.2) — فيديو متحرك حقيقي",
+      "flow_credits": "high",
+      "best_for": "Hooks, hero story scenes with walking/gesturing characters, flowing water, swaying lanterns, camera orbit"
+    },
+    "nano_banana_motion": {
+      "name_ar": "Nano Banana / Motion Stills + مونتاج FFmpeg",
+      "flow_credits": "zero",
+      "best_for": "Spiritual reminders, Quran/adhkar, dawn scenes, isometric explainers, paper-cut layered stills, closing scenes — unlimited monthly volume"
+    },
+    "hybrid": {
+      "name_ar": "الهجين الذكي (Flow للقطات البطلة + Nano Banana لباقي المشاهد)",
+      "flow_credits": "low_medium",
+      "best_for": "Recommended default for daily Reels — stretches 1,000 monthly credits across 50-80+ polished videos"
+    }
+  },
+  "styles": [
+    {
+      "id": "01",
+      "slug": "storybook_2d",
+      "name_ar": "كرتون 2D قصصي دافئ",
+      "name_en": "Warm 2D Storybook Islamic Animation",
+      "reference_image": "design_system/references/01_storybook_2d.jpg",
+      "palette_hex": ["#E9A95B", "#2B747E", "#D59B68", "#263E5B", "#F6E6CB"],
+      "best_for": ["everyday moral stories", "neighborly kindness", "family/parenting lessons", "character dialogues"],
+      "default_track": "hybrid",
+      "default_sky": "sunset",
+      "default_font_pairing": "A",
+      "ratings": { "hook": 5, "motion": 4, "islamic_warmth": 5, "speed": "medium-fast" },
+      "prompt_anchor": "Warm vibrant 2D cel-shaded storybook animated film still with rich Islamic architecture aesthetic, carved mashrabiya wooden balconies, sand-colored plaster houses, turquoise arched doors, hanging brass lanterns, warm golden lighting, expressive modestly dressed everyday Muslim character, soft drifting clouds, gentle floating dust motes, zero text, zero watermarks."
+    },
+    {
+      "id": "02",
+      "slug": "soft_3d",
+      "name_ar": "عالم ثلاثي الأبعاد ناعم",
+      "name_en": "Soft Stylized 3D World",
+      "reference_image": "design_system/references/02_soft_3d.jpg",
+      "palette_hex": ["#56A9D6", "#F0CAA1", "#347D6C", "#C25C89", "#849668"],
+      "best_for": ["viral Reels", "youth & family content", "upbeat practical tips", "high-energy storytelling"],
+      "default_track": "google_flow",
+      "default_sky": "day",
+      "default_font_pairing": "B",
+      "ratings": { "hook": 5, "motion": 5, "islamic_warmth": 4, "speed": "medium" },
+      "prompt_anchor": "Stylized soft 3D animated film still (tactile matte clay and smooth painted textures, global illumination), sunlit Islamic courtyard street with pastel-sand houses, glazed emerald and cobalt tile arches, olive and palm trees, octagonal stone fountain, puffy 3D clouds in vibrant azure sky, friendly modestly dressed everyday Muslim character gesturing cheerfully, shallow cinematic depth of field, zero text, zero watermarks."
+    },
+    {
+      "id": "03",
+      "slug": "papercut",
+      "name_ar": "فن الطبقات الورقية البارزة",
+      "name_en": "Layered Paper-Cut Parallax",
+      "reference_image": "design_system/references/03_papercut.jpg",
+      "palette_hex": ["#173E63", "#D8AF52", "#2C7A8C", "#E5CDA0", "#F3A947"],
+      "best_for": ["reflection & tadabbur", "simplified fiqh", "signature brand series", "Ramadan / special series"],
+      "default_track": "nano_banana_motion",
+      "default_sky": "night",
+      "default_font_pairing": "A",
+      "ratings": { "hook": 5, "motion": 3, "islamic_warmth": 5, "speed": "fast-medium" },
+      "prompt_anchor": "Multi-layered cut-paper craft diorama art with realistic soft directional drop shadows between textured cardstock layers, deep twilight indigo sky with star perforations and gold foil crescent moon, scalloped Islamic arches, stacked desert town houses with glowing warm amber cut-out windows, date palm silhouettes, modest traveler silhouette holding a glowing lantern on a curved footpath, royal blue teal gold and cream cardstock palette, zero text, zero watermarks."
+    },
+    {
+      "id": "04",
+      "slug": "isometric",
+      "name_ar": "موشن جرافيك أيزومتريك معاصر",
+      "name_en": "Modern Vector Isometric Motion",
+      "reference_image": "design_system/references/04_isometric.jpg",
+      "palette_hex": ["#3BA9A4", "#90D1D3", "#DC7F4D", "#F2DFBB", "#CFA44D"],
+      "best_for": ["structured explainers", "fiqh & rulings", "step-by-step concepts", "community/market examples"],
+      "default_track": "nano_banana_motion",
+      "default_sky": "day",
+      "default_font_pairing": "B",
+      "ratings": { "hook": 4, "motion": 4, "islamic_warmth": 4, "speed": "very-fast" },
+      "prompt_anchor": "Ultra-crisp colorful modern isometric vector illustration cutaway block of a vibrant Islamic neighborhood: turquoise-domed small mosque and slim minaret, cream courtyard houses with terracotta roofs, tiled fountain pool, cypress and palm trees, shaded market stall with spice baskets, cheerful daylight sky gradient cyan to pale apricot with minimal geometric clouds and subtle golden eight-pointed stars, tiny clean stylized characters walking and talking, zero text, zero watermarks."
+    },
+    {
+      "id": "05",
+      "slug": "painterly_25d",
+      "name_ar": "لوحات سينمائية متحركة",
+      "name_en": "Cinematic Painterly 2.5D",
+      "reference_image": "design_system/references/05_painterly_25d.jpg",
+      "palette_hex": ["#2A385C", "#E68E4A", "#B98A5B", "#8E3B36", "#F0BC60"],
+      "best_for": ["seerah & Islamic history", "scholar biographies", "emotional sermons", "civilization stories"],
+      "default_track": "hybrid",
+      "default_sky": "sunset",
+      "default_font_pairing": "A",
+      "ratings": { "hook": 5, "motion": 3, "islamic_warmth": 5, "speed": "fast" },
+      "prompt_anchor": "Rich digital painterly cinematic matte painting (2.5D documentary animation style), historic Islamic city avenue with tall carved sandstone arches, glowing amber hanging lanterns, woven silk canopies, majestic illuminated domed mosque rising against a sweeping indigo-violet and burnt-orange dusk sky with emerging stars, dignified cloaked traveler viewed respectfully from three-quarter back/side angle, warm rim lighting, drifting incense/dust motes, zero text, zero watermarks."
+    },
+    {
+      "id": "06",
+      "slug": "golden_hour",
+      "name_ar": "أجواء الفجر والغروب الروحانية",
+      "name_en": "Spiritual Golden Hour & Lantern",
+      "reference_image": "design_system/references/06_golden_hour.jpg",
+      "palette_hex": ["#F2B98A", "#B5A1BF", "#6C96A0", "#F6E9CE", "#C9953F"],
+      "best_for": ["Quran verses", "morning/evening adhkar", "dua & short reflections", "tranquil Friday posts"],
+      "default_track": "nano_banana_motion",
+      "default_sky": "dawn",
+      "default_font_pairing": "C",
+      "ratings": { "hook": 5, "motion": 2, "islamic_warmth": 5, "speed": "very-fast" },
+      "prompt_anchor": "Serene spiritual atmospheric stylized illustration, dawn golden-hour mood viewed from an ornate carved marble and brass arched terrace overlooking a peaceful hillside Islamic town of ivory domes and slender minarets bathed in soft mist, glowing rose-gold apricot lavender and soft turquoise morning sky, hanging openwork brass lantern casting warm bokeh light, white birds gliding in distance, wooden Quran stand near jasmine vines, zero text, zero watermarks."
+    }
+  ],
+  "sky_moods": {
+    "dawn": { "name_ar": "الفجر", "mood": "الأمل والبداية الجديدة", "best_for": "أذكار الصباح، التوبة، الفرج" },
+    "day": { "name_ar": "النهار", "mood": "الوضوح والنشاط", "best_for": "المواقف اليومية، المعاملات، العلم" },
+    "sunset": { "name_ar": "الغروب", "mood": "الدفء والعبرة المؤثرة", "best_for": "القصص المؤثرة، بر الوالدين، التأمل" },
+    "night": { "name_ar": "الليل", "mood": "السكينة والخشوع", "best_for": "قيام الليل، الرقائق، المناجاة" }
+  },
+  "font_pairings": {
+    "A": { "label": "كلاسيكي فخم", "heading": "Amiri", "body": "Noto Sans Arabic", "best_for": "السيرة، القصص التراثية، الآيات، المواعظ" },
+    "B": { "label": "عصري واضح للريلز", "heading": "Noto Kufi Arabic", "body": "Noto Sans Arabic", "best_for": "النصائح السريعة، الفقه، الشروحات، الكابشن الخاطف" },
+    "C": { "label": "روحاني ودافئ", "heading": "Lateef", "body": "Noto Naskh Arabic", "best_for": "الأذكار، الرقائق، خواطر الفجر والدعاء" }
+  },
+  "brand_palettes": {
+    "A": { "name_ar": "ليالي قرطبة", "hex": ["#0F2744", "#1C6B74", "#D8A24A", "#F6ECD8"] },
+    "B": { "name_ar": "نسيم الحارة الدافئة", "hex": ["#C96A44", "#E8C18B", "#5F7A5A", "#3C8DC5"] },
+    "C": { "name_ar": "روض الزمرد", "hex": ["#0E3B34", "#2B7A69", "#C8963E", "#FAF4E6"] },
+    "D": { "name_ar": "فجر المدينة", "hex": ["#52567A", "#D98C84", "#EFC28F", "#FAF6EE"] }
+  },
+  "shared_references": {
+    "sky_moods": "design_system/references/sky_moods_4times.jpg",
+    "character_poses": "design_system/references/character_motion_poses.jpg",
+    "reel_storyboard": "design_system/references/reel_storyboard_example.jpg",
+    "brand_cover": "design_system/references/cover_brand_art.jpg"
+  }
+}

@@ -58,6 +58,23 @@ Find the repo root (usually `/home/antigravity/abdallaheissa77-sketchh/facebook-
 .venv/bin/python -m unittest discover -s tests -v
 ```
 
+## Video Design System & Smart Routing (6 Styles — No Whiteboard!)
+All videos and Reels use our unified visual system stored in this repo:
+- **Master guide:** `design_system/DESIGN_SYSTEM.md`
+- **Machine-readable catalog:** `design_system/styles.json`
+- **Reference images (all 6 styles + sky moods + character poses + 9:16 storyboard):** `design_system/references/`
+- **Smart routing skill:** `.agents/skills/video-design-system/SKILL.md`
+
+### Default Behavior for Every New Video Request
+1. **Never use whiteboard sketch style.** Always build colorful Islamic worlds with sky, architecture, warm lighting, and visual motion.
+2. **Recommend before generating:** Analyze the video topic/mood and recommend the best style from the **6 saved styles** (`01_storybook_2d`, `02_soft_3d`, `03_papercut`, `04_isometric`, `05_painterly_25d`, `06_golden_hour`), plus sky mood (`dawn`/`day`/`sunset`/`night`), Arabic font pairing (`Amiri` / `Noto Kufi Arabic` / `Lateef`), and production track.
+3. **Conserve Google Flow Pro credits (1,000/month + 50/day ≈ ~33 clips × 10s @ 720p):**
+   - **Track A — Google Flow (`Omni Flash 1.2`):** Deliver copy-paste prompts + reference images + credit estimate; edit returned `.mp4` clips via `ffmpeg`.
+   - **Track B — Nano Banana / Motion Stills (`0 Flow credits`):** Generate cohesive scene images + animated Ken Burns/lighting/caption montage via `ffmpeg`.
+   - **Track C — Smart Hybrid *(recommended default)*:** Use 1–2 short Flow clips (Hook / key action) + Nano Banana Motion Stills for supporting scenes to stretch monthly credits across **50–80+ polished Reels**.
+4. **Arabic text rule:** Never rely on AI-generated Arabic text inside images/video; burn verified Quran/hadith/captions with real installed Arabic fonts in the `9:16` safe zone (bottom ~15–18% clear).
+5. **Visual ethics:** Everyday modest characters only; never depict Prophets' or Sahaba faces.
+
 ## Operational & Safety Rules
 - Never echo, print, commit, or write `FACEBOOK_PAGE_ACCESS_TOKEN`.
 - Never call `upload-reel` twice for the same video (30 API-published Reels / 24h limit).
