@@ -74,6 +74,11 @@ All videos and Reels use our unified visual system stored in this repo:
    - **Track C — Smart Hybrid *(recommended default)*:** Use 1–2 short Flow clips (Hook / key action) + Nano Banana Motion Stills for supporting scenes to stretch monthly credits across **50–80+ polished Reels**.
 4. **Arabic text rule:** Never rely on AI-generated Arabic text inside images/video; burn verified Quran/hadith/captions with real installed Arabic fonts in the `9:16` safe zone (bottom ~15–18% clear).
 5. **Visual ethics:** Everyday modest characters only; never depict Prophets' or Sahaba faces.
+6. **Voiceover / audio rule (NEVER generate voiceover yourself):** For every video, do **not** synthesize or generate the voiceover audio (TTS) yourself. Always deliver a **complete, copy-paste Voiceover Prompt & Script** first containing:
+   - **At the very top:** exact voice direction (voice persona/gender/age feel, tone, emotion, accent/dialect, delivery style, pacing/speed, and background mood/silence preference).
+   - **Target duration:** total recording length (e.g., `28–32s`) plus brief per-scene timing cues so it matches the video cuts.
+   - **Exact spoken script:** clean Arabic text with diacritics/tashkeel where helpful for pronunciation, plus natural pause markers (`[وقفة 0.5ث]`, `[وقفة 1ث]`) and emphasis notes.
+   - **Wait for the user's audio file** (`MP3`, `WAV`, `M4A`, etc.) — once received, clean/normalize/sync it to the scenes, align captions to the actual voiceover timing, and mux it onto the final video via `ffmpeg`.
 
 ## Daily Cairo Prayer Photo Posts (`prayer_automation/`)
 - Generates 5 daily `1080×1080` Arabic prayer cards with dynamic sky-mood themes (`fajr` dawn, `dhuhr`/`jumuah` serene turquoise, `asr` golden afternoon, `maghrib` sunset twilight, `isha` starry night) using bundled fonts (`prayer_automation/fonts/`) and exact Cairo prayer times (الهيئة المصرية العامة للمساحة, automatic `Africa/Cairo` DST).
