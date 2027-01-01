@@ -75,6 +75,15 @@ All videos and Reels use our unified visual system stored in this repo:
 4. **Arabic text rule:** Never rely on AI-generated Arabic text inside images/video; burn verified Quran/hadith/captions with real installed Arabic fonts in the `9:16` safe zone (bottom ~15–18% clear).
 5. **Visual ethics:** Everyday modest characters only; never depict Prophets' or Sahaba faces.
 
+## Daily Cairo Prayer Photo Posts (`prayer_automation/`)
+- Generates 5 daily `1080×1080` Arabic prayer cards with dynamic sky-mood themes (`fajr` dawn, `dhuhr`/`jumuah` serene turquoise, `asr` golden afternoon, `maghrib` sunset twilight, `isha` starry night) using bundled fonts (`prayer_automation/fonts/`) and exact Cairo prayer times (الهيئة المصرية العامة للمساحة, automatic `Africa/Cairo` DST).
+- Schedules all 5 daily photo posts natively on Facebook at exact Adhan times (idempotent — skips already-scheduled slots and avoids repeating recent quotes):
+  ```bash
+  .venv/bin/python -m prayer_automation.schedule_day
+  # Preview without posting:
+  .venv/bin/python -m prayer_automation.schedule_day --dry-run --out-dir /tmp/prayer_preview
+  ```
+
 ## Operational & Safety Rules
 - Never echo, print, commit, or write `FACEBOOK_PAGE_ACCESS_TOKEN`.
 - Never call `upload-reel` twice for the same video (30 API-published Reels / 24h limit).
